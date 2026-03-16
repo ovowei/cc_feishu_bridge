@@ -1,0 +1,17 @@
+{
+  "mode": "full",
+  "feishu": {
+    "appId": "YOUR_FEISHU_APP_ID",
+    "targetOpenId": "YOUR_TARGET_OPEN_ID"
+  },
+  "bridge": {
+    "port": 19199
+  },
+  "claude": {
+    "binary": "claude",
+    "defaultCwd": "/Users/you",
+    "allowedTools": "Read,Write,Edit,Bash,Glob,Grep",
+    "maxResponseChars": 3500,
+    "timeoutMs": 600000
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "cc-feishu-bridge",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Claude Code <-> Feishu bridge: notifications and bidirectional control",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "install-hooks": "node scripts/install-hooks.mjs",
+    "uninstall-hooks": "node scripts/uninstall-hooks.mjs"
+  },
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.59.0",
+    "express": "^5.1.0"
+  }
+}
